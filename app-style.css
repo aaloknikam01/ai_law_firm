@@ -78,6 +78,52 @@ input, textarea { font-family: inherit; }
 .nav-item:hover { background: rgba(255,255,255,0.05); color: var(--text); }
 .nav-item.active { background: rgba(26,86,255,0.15); color: #6fa3ff; }
 .nav-item .nav-icon { font-size: 1rem; width: 20px; text-align: center; }
+/* ── Language Selector ────────────────────────── */
+#lang-selector {
+  padding: 12px 12px 8px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 8px;
+}
+.lang-selector-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+.lang-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.lang-btn {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.15s;
+  min-width: 30px;
+  text-align: center;
+}
+.lang-btn:hover {
+  background: rgba(26,86,255,0.12);
+  border-color: rgba(26,86,255,0.3);
+  color: #6fa3ff;
+}
+.lang-btn.lang-active {
+  background: rgba(26,86,255,0.2);
+  border-color: rgba(26,86,255,0.5);
+  color: #6fa3ff;
+  box-shadow: 0 0 0 1px rgba(26,86,255,0.3);
+}
+
 .sidebar-bottom {
   padding: 16px 12px 0;
   border-top: 1px solid var(--border);
